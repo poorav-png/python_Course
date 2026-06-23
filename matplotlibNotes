@@ -1,0 +1,25 @@
+import matplotlib.pyplot as plt
+
+students= ["Alice","Bob","Charlie","David"]
+marks=[88,75,92,60]
+
+# create figure size
+
+plt.figure(figsize=(12,4))
+
+#------------------- Line Chart ---------------------------------
+
+plt.subplot(1,3,1)  # row , columns , positions
+plt.plot(students, marks, marker="o",color = "blue")
+plt.title("Line chart")
+
+#------------------- Bar Chart ----------------------------------
+
+plt.subplot(1,3,2)
+plt.bar(students , marks, color="orange")
+plt.title("Bar chart") # adds title
+
+#------------------- Pie Chart ----------------------------------
+
+plt.subplot(1,3,3)
+plt.pie(marks,label=students , autopct="1% ")
